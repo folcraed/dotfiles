@@ -3,7 +3,7 @@
   border: none;
   border-radius: 10px;
   padding: 2px 2px;
-  font-family: "Noto Sans", FontAwesome;
+  font-family: "Noto Sans", "Symbols Nerd Font";
   min-height: 0px;
 }
 
@@ -22,12 +22,11 @@ window#waybar.hidden {
 }
 
 tooltip {
-  background: rgba(19, 33, 64, 0.5);
+  background: rgba(19, 33, 64, 0.8);
   border: 1px solid #0e2c6a;
 }
 
 tooltip label {
-  background: rgba(19, 33, 64, 0.5);
   color: #abb2bf;
   font-size: 14px;
 }
@@ -137,6 +136,7 @@ tooltip label {
 }
 
 #tray menu {
+  background: rgba(19, 33, 64, 0.8);
   color: #abb2bf;
 }
 
