@@ -116,7 +116,11 @@ function eou --description "EOS Update system"
 end
 
 function icat --description "View image file with kitty terminal viewer"
-	kitty icat $argv
+    kitty icat $argv
+end
+
+function kfc --description "Kitty preview files in current directory"
+    kitten choose-files
 end
 
 function lr --description "Sorts with newest at the top of list"

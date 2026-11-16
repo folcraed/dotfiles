@@ -95,6 +95,7 @@ alias fzb='fzf -e --preview="bat --color=always {}"'
 alias grep='grep --color=auto'
 alias icat='kitty icat $s'
 alias jvac='sudo journalctl --vacuum-files=2'
+alias kfc="kitten choose-files"
 alias later='lynx "https://forecast.weather.gov/MapClick.php?CityName=Missoula&state=MT&site=MSO&lat=46.9181&lon=-114.153&unit=0&lg=english&FcstType=text&TextType=1"'
 alias la='eza -alh $s'
 alias lr='eza -alh --sort=newest -r' # Sorts with newest at top of list
