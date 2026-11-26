@@ -1,20 +1,19 @@
 * {
   all: unset;
   border: none;
-  border-radius: 10px;
-  padding: 2px 2px;
+  border-radius: 14px;
+  padding: 0 0.34em;
   font-family: "Noto Sans", "Symbols Nerd Font";
   min-height: 0px;
 }
 
 window#waybar {
-  background: rgba(10, 23, 55, 0.5);
+  background: rgba(40, 44, 52, 0.4);
   color: #abb2bf;
   transition-property: background-color;
   transition-duration: 0.5s;
   border-radius: 0px;
   font-size: 13px;
-  font-weight: bold;
 }
 
 window#waybar.hidden {
@@ -22,7 +21,7 @@ window#waybar.hidden {
 }
 
 tooltip {
-  background: rgba(19, 33, 64, 0.8);
+  background: rgba(40, 44, 52, 0.8);
   border: 1px solid #0e2c6a;
 }
 
@@ -31,17 +30,10 @@ tooltip label {
   font-size: 14px;
 }
 
-#workspaces {
-  margin: 2px 2px 3px 2px;
-  padding: 0px 1px;
-  border-radius: 10px;
-  border: 0px;
-}
-
 #workspaces button {
-  padding: 0 0.5em;
-  margin: 2px 4px 2px 4px;
-  background-color: #282c34;
+  font-weight: bold;
+  margin: 1px 5px 1px 5px;
+  background: #282c34;
   color: #abb2bf;
 }
 
@@ -51,67 +43,50 @@ tooltip label {
 }
 
 #workspaces button.focused {
-  background-color: #98c379;
+  background: #98c379;
   color: #282c34;
 }
 
 #workspaces button.urgent {
-  background-color: #eb4d4b;
+  background: #eb4d4b;
 }
 
 #taskbar {
-  background: #abb2bf;
-  padding: 0 0.5em;
-  border-radius: 10px;
+  padding: 0 0px;
+  margin: 5px 1px;
+  background: #eff0f1;
+  color: #000000;
 }
 
-#taskbar button {
-  margin: 0px;
-  padding: 0px 5px 0px 5px;
-}
-
-#clock,
-#cpu,
-#memory,
-#temperature,
-#custom-nvidia,
-#wireplumber,
-#tray,
-#idle_inhibitor,
-#window,
-#taskbar,
-#workspaces {
-  margin: 0 4px;
-  padding: 0 0.7em;
+#custom-nvidia {
+  margin: 5px 0px;
+  background: #eff0f1;
+  color: #000000;
 }
 
 #clock,
 #cpu,
 #memory,
 #temperature,
-#custom-nvidia,
 #wireplumber,
 #tray,
 #idle_inhibitor,
-#taskbar,
 #workspaces {
-  background-color: #132140;
-  border: 1px solid #0e2c6a;
-  color: #abb2bf;
+  margin: 5px 3px;
+  background: #eff0f1;
+  color: #000000;
 }
 
-/* If workspaces is the leftmost module, omit left margin */
 .modules-left > widget:first-child > #workspaces {
   margin-left: 5px;
 }
 
-/* If workspaces is the rightmost module, omit right margin */
 .modules-right > widget:last-child > #workspaces {
   margin-right: 5px;
 }
 
 #window {
-  border-radius: 8px;
+  font-weight: bold;
 }
 
 #wireplumber.muted {
@@ -119,7 +94,7 @@ tooltip label {
 }
 
 #temperature.critical {
-  background-color: #e06c75;
+  background: #e06c75;
   color: #000000;
 }
 
@@ -132,7 +107,7 @@ tooltip label {
 }
 
 #tray > .needs-attention {
-  background-color: #eb4d4b;
+  background: #eb4d4b;
 }
 
 #tray menu {
@@ -141,10 +116,9 @@ tooltip label {
 }
 
 #idle_inhibitor {
-  color: #f8f8f2;
+  color: #000000;
 }
 
 #idle_inhibitor.activated {
-  background-color: #f8f8f2;
-  color: #44475a;
+  color: #eb4d4b;
 }
