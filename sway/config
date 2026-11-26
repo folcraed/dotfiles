@@ -26,6 +26,7 @@ font pango:"Roboto" 12
 
 #Set tile gaps
 gaps inner 10
+smart_gaps on
 
 # Set the border for windows
 client.focused  #55ff7f #98c379 #ffffff #00ff7f #98c379
